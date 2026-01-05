@@ -15,6 +15,12 @@ A Python program to simulate and visualize **Newton's Rings interference pattern
 - **Language:** Python
 - **Libraries:** NumPy, Matplotlib
 
+## Example
+Here’s an example of Newton’s Rings generated with default parameters (λ = 550 nm, R = 1000 mm, field = 10 mm):
+
+![Newton's Rings Example](rings.png)
+
+
 ## ⚙️ Setup Instructions
 1. Clone the repository:
    ```bash
