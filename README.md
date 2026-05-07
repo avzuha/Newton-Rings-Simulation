@@ -1,8 +1,8 @@
-# 🔬 Newton's Rings Simulation
+#  Newton's Rings Simulation
 
 A Python program to simulate and visualize **Newton's Rings interference pattern** using numerical methods and `matplotlib`.
 
-## 📌 Features
+##  Features
 - Generates Newton’s rings based on user-defined parameters:
   - Wavelength (nm)
   - Radius of curvature of lens (mm)
@@ -11,7 +11,7 @@ A Python program to simulate and visualize **Newton's Rings interference pattern
 - Displays the interference pattern as a 2D intensity map.
 - Optionally saves the generated image to a file.
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Language:** Python
 - **Libraries:** NumPy, Matplotlib
 
@@ -20,8 +20,10 @@ Here’s an example of Newton’s Rings generated with default parameters (λ = 
 
 ![Newton's Rings Example](rings.png)
 
+## Future Improvements 
+Building better UI
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 1. Clone the repository:
    ```bash
    git clone https://github.com/avzuha/Newton-Rings-Simulation.git
